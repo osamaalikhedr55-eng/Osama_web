@@ -1,0 +1,57 @@
+  <button class="add">add product +</button>
+    <input type="checkbox" id="mail">
+    <label for="mail" class="mail">✉️</label>
+<img src="G:\html\.vscode\تنزيل-removebg-preview.png" class="user" width="40">
+<img src=".vscode/logo.png" class="logo">
+<h1 class="name">Osama Web</h1>
+
+<input type="search" id="ser" placeholder="search"/>  
+<label for="ser" class="ser1">☌</label>
+
+
+<div class="our">
+<a href="index2.html" >Home</a>
+<a href="ser.html">Services</a>
+<a href="ab.html">About Us</a>
+<a href="contact.html"class="home" >Contact Us</a>
+</div>
+
+
+<!-- About Us Section -->
+<section class="about-us">
+    <div class="about-container">
+
+        <div class="about-text">
+            <h2>About Us</h2>
+            <p class="about-desc">
+                نحن فريق متخصص في تطوير الحلول الرقمية الحديثة.
+                نؤمن أن النجاح يبدأ بفكرة قوية وتنفيذ احترافي،
+                لذلك نقدم خدمات عالية الجودة تساعد عملاءنا على النمو والتميز في السوق.
+            </p>
+
+            <div class="about-highlights">
+                <div class="highlight">
+                    <h3>10+</h3>
+                    <span>سنوات خبرة</span>
+                </div>
+
+                <div class="highlight">
+                    <h3>200+</h3>
+                    <span>مشروع ناجح</span>
+                </div>
+
+                <div class="highlight">
+                    <h3>150+</h3>
+                    <span>عميل سعيد</span>
+                </div>
+            </div>
+
+            <a href="#" class="about-btn">اكتشف المزيد</a>
+        </div>
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978" alt="about">
+        </div>
+
+    </div>
+</section>

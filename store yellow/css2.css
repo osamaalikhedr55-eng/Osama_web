@@ -1,0 +1,258 @@
+body{
+    padding: 0;
+    margin: 0;
+
+}
+.sign-up{
+border: 2px solid gray;
+width: 800px;
+height: 400px;
+position: relative;
+top: 290px;
+left: 50%;
+border-radius: 20px;
+transform: translate(-50%,-50%);
+background-color:transparent;
+display: grid;
+gap:30px;
+box-shadow: 4px 4px 10px black,
+-4px -4px 10px black;
+border: none;
+outline: none;
+
+
+}
+.log{
+    position: absolute;
+    top: 450px;
+    z-index: 10000;
+left: 450px;
+font-size: 20px;
+}
+.sign-up input{
+    outline: none; 
+    background: transparent;
+    border-radius: 10px;
+}
+.sign-up:focus{
+    outline: none;
+
+}
+#name1{
+border:2px solid mediumpurple;
+height: 30px;
+
+position: relative;
+top: 50px;
+left: 25px;
+width: 330px;
+padding: 5px 10px;
+color: mediumpurple;
+
+}
+.name1{
+    position: relative;
+    top: -32px;
+    width: fit-content;
+    background-color: white;
+    padding: 0 5px;
+
+    left: 40px;
+}
+#name1:hover + .name1{
+    color: mediumpurple;
+}
+
+
+#name2{
+border:2px solid mediumpurple;
+height: 30px;
+
+position: relative;
+top: -72px;
+left: 425px;
+width: 330px;
+padding: 5px 10px;
+color: mediumpurple;
+
+}
+.name2{
+    position: relative;
+    top: -155px;
+    width: fit-content;
+    background-color: white;
+    padding: 0 5px;
+
+    left: 442px;
+}
+#name2:hover + .name2{
+    color: mediumpurple;
+}
+
+
+#em{
+border:2px solid mediumpurple;
+height: 30px;
+
+position: relative;
+top: -122px;
+left: 25px;
+width: 330px;
+padding: 5px 10px;
+color: mediumpurple;
+
+}
+.em{
+    position: relative;
+    top: -205px;
+    width: fit-content;
+    background-color: white;
+    padding: 0 5px;
+
+    left: 42px;
+}
+#em:hover + .em{
+    color: mediumpurple;
+}
+
+#pass{
+border:2px solid mediumpurple;
+height: 30px;
+
+position: relative;
+top: -243px;
+left: 425px;
+width: 330px;
+padding: 5px 10px;
+color: mediumpurple;
+
+}
+.pass{
+    position: relative;
+    top: -326px;
+    width: fit-content;
+    background-color: white;
+    padding: 0 5px;
+
+    left: 442px;
+}
+#pass:hover + .pass{
+    color: mediumpurple;
+}
+#pass2{
+border:2px solid mediumpurple;
+height: 30px;
+
+position: relative;
+top: -292px;
+left: 25px;
+width: 330px;
+padding: 5px 10px;
+color: mediumpurple;
+
+}
+.pass2{
+    position: relative;
+    top: -376px;
+    width: fit-content;
+    background-color: white;
+    padding: 0 5px;
+
+    left: 42px;
+}
+#pass2:hover + .pass2{
+    color: mediumpurple;
+}
+#age{
+border:2px solid mediumpurple;
+height: 30px;
+
+position: relative;
+top: -415px;
+left:400px;
+width: 100px;
+padding: 5px 10px;
+color: mediumpurple;
+}
+.age{
+position: relative;
+top: -498px;
+left:440px;
+width: fit-content;
+padding: 0 5px;
+background: white;
+
+
+
+
+}
+#age:hover + .age{
+    color: mediumpurple;
+}
+#check{
+border:2px solid mediumpurple;
+height: 30px;
+
+position: absolute;
+top: 200px;
+z-index: 10000;
+left:550px;
+width: 100px;
+padding: 5px 10px;
+color: mediumpurple;
+}
+.check{
+position:absolute;
+top: 204px;
+left:640px;
+width: fit-content;
+padding: 0 5px;
+background: white;
+font-size: 25px
+
+
+
+
+}
+#check:hover + .check{
+    color: mediumpurple;
+}
+.go{
+    position: absolute;
+    top: 380px;
+    left: 320px;
+    width: 720px;
+    border-radius: 15px;
+    height: 50px;
+    border: none;
+    outline: none;
+    background: mediumpurple;
+    color: white;
+    font-weight: bold;
+    transition: .5s;
+}
+.go:hover{
+    background: rebeccapurple;
+}
+.back{
+    background: mediumpurple;
+    width: 120px;
+    height: 30px;
+    color: white;
+    font-weight:bolf;
+ position: absolute;
+ top:20px;
+ left: 30px;
+ padding-top: 5px;
+ font-size: 20px;
+ cursor: pointer;
+ text-align: center;
+ text-decoration: none;
+ border-radius:11px; 
+transition: .5s;
+}
+.back:hover{
+background: rebeccapurple;
+
+
+}
